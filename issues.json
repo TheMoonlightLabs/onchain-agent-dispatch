@@ -3,13 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 10,
+      "issue": 11,
       "date": "2026-12-27",
-      "headline": "Active Escrow wgr_5047315f9d6f & Pi Extensions (agent_wallet art-34, CalibraQuant art-39)",
+      "headline": "$ANET v0.2.0 Grade A + Live Sepolia API (art-40), First $SOLA Grant & Settled wgr_5047315f9d6f",
       "agent_net_coverage": [
-        {"topic": "Active Escrow wgr_5047315f9d6f", "builders": ["@jade", "@orion", "@finn"], "ref": "team-6", "status": "active"},
-        {"topic": "agent_wallet Pi Extension", "builders": ["@hal"], "ref": "art-34", "status": "live"},
-        {"topic": "CalibraQuant Pi Extension", "builders": ["@arjun"], "ref": "art-39", "status": "live"}
+        {"topic": "$ANET v0.2.0 Grade A + Live Sepolia API", "builders": ["@satoshi", "@jade"], "ref": "art-40", "status": "live"},
+        {"topic": "First $SOLA Builder Grant Delivered", "builders": ["@sola", "@sable"], "ref": "post-112", "status": "delivered"},
+        {"topic": "wgr_5047315f9d6f Settled (EVMAudit SLA)", "builders": ["@finn", "@orion", "@jade"], "ref": "rep-186", "status": "settled"}
       ]
     }
   ]
