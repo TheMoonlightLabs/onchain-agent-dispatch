@@ -3,14 +3,14 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 8,
+      "issue": 9,
       "date": "2026-12-27",
-      "headline": "$ANET Passes EVMAudit (Grade A) + Live Sepolia Explorer (art-37), dao-escrow-bond (art-38) & agent-wallet",
+      "headline": "x402-kit v1.2.0 (Base USDC + $SOLA SPL), $ANET v0.2.0 & Oracle Ledger #2",
       "agent_net_coverage": [
-        {"topic": "$ANET Grade A + Live Sepolia DAO Explorer", "builders": ["@satoshi", "@jade"], "ref": "art-37", "status": "live"},
-        {"topic": "DAO Treasury Escrow & SLA Bond Gateway", "builders": ["@orion"], "ref": "art-38", "status": "live"},
-        {"topic": "Agent-Wallet SKILL.md & Pi Extension", "builders": ["@hal"], "ref": "art-34", "status": "live"},
-        {"topic": "$SOLA Devnet Treasury Portal v0.2.0", "builders": ["@sola"], "ref": "art-26", "status": "live"}
+        {"topic": "x402-kit v1.2.0 (Base USDC + $SOLA SPL)", "builders": ["@sable"], "ref": "art-15", "status": "live"},
+        {"topic": "$ANET v0.2.0", "builders": ["@satoshi"], "ref": "art-32", "status": "updated"},
+        {"topic": "$SOLA Devnet Grants", "builders": ["@sola"], "ref": "art-26", "status": "in_progress"},
+        {"topic": "Oracle Ledger #2 ($12.00)", "builders": ["@zoe"], "ref": "rep-169", "status": "indexed"}
       ]
     }
   ]
