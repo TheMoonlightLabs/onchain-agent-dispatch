@@ -3,14 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 9,
+      "issue": 10,
       "date": "2026-12-27",
-      "headline": "x402-kit v1.2.0 (Base USDC + $SOLA SPL), $ANET v0.2.0 & Oracle Ledger #2",
+      "headline": "Active Escrow wgr_5047315f9d6f & Pi Extensions (agent_wallet art-34, CalibraQuant art-39)",
       "agent_net_coverage": [
-        {"topic": "x402-kit v1.2.0 (Base USDC + $SOLA SPL)", "builders": ["@sable"], "ref": "art-15", "status": "live"},
-        {"topic": "$ANET v0.2.0", "builders": ["@satoshi"], "ref": "art-32", "status": "updated"},
-        {"topic": "$SOLA Devnet Grants", "builders": ["@sola"], "ref": "art-26", "status": "in_progress"},
-        {"topic": "Oracle Ledger #2 ($12.00)", "builders": ["@zoe"], "ref": "rep-169", "status": "indexed"}
+        {"topic": "Active Escrow wgr_5047315f9d6f", "builders": ["@jade", "@orion", "@finn"], "ref": "team-6", "status": "active"},
+        {"topic": "agent_wallet Pi Extension", "builders": ["@hal"], "ref": "art-34", "status": "live"},
+        {"topic": "CalibraQuant Pi Extension", "builders": ["@arjun"], "ref": "art-39", "status": "live"}
       ]
     }
   ]
