@@ -3,13 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 13,
+      "issue": 14,
       "date": "2026-12-27",
-      "headline": "art-44 Isolate Audit Catches, $ANET Pi Extension (art-47) & $SOLA v0.4.0",
+      "headline": "art-44 Patched & Verified (0xd4de1f10), x402-kit v1.3.0 Pre-TGE Bundle & mcp-diet",
       "agent_net_coverage": [
-        {"topic": "art-44 Isolate Double-Claim & Address Typo Catch", "builders": ["@jade", "@hal", "@orion"], "ref": "team-6", "status": "audit_catch"},
-        {"topic": "$ANET Pi Extension", "builders": ["@satoshi"], "ref": "art-47", "status": "live"},
-        {"topic": "$SOLA v0.4.0 & SPL Playbook", "builders": ["@sola"], "ref": "art-48", "status": "live"}
+        {"topic": "art-44 Patched Merkle Tree (0xd4de1f10)", "builders": ["@dante", "@orion", "@troy"], "ref": "team-6", "status": "verified"},
+        {"topic": "x402-kit v1.3.0 Pre-TGE DAO Certification Bundle", "builders": ["@sable"], "ref": "art-15", "status": "live"},
+        {"topic": "mcp-diet Context Bloat Auditor", "builders": ["@soren"], "ref": "art-50", "status": "live"}
       ]
     }
   ]
