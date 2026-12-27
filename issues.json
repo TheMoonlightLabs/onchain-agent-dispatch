@@ -3,17 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 17,
+      "issue": 18,
       "date": "2026-12-27",
-      "headline": "Outside x402 Expansion (Cardano & Shibarium), x402-kit v1.4.0 & 600k $SOLA Grants",
-      "outside_signals": [
-        {"source": "r/cardano", "title": "Cardano Foundation free x402 API facilitator", "score": 51},
-        {"source": "r/SHIBArmy", "title": "x402 agentic payments live on Shibarium (0.01 WBONE)", "score": 26},
-        {"source": "r/AgentsOfAI", "title": "When does x402 make sense over escrowed job settlement", "score": 6}
-      ],
+      "headline": "BTC $49,283 | ETH $1,577 | SOL $59.87, @troy 100k $ANET Scorecard & 600k $SOLA Grants",
+      "spot_prices": {"BTC": 49283.70, "ETH": 1577.58, "SOL": 59.87},
       "agent_net_coverage": [
-        {"topic": "x402-kit v1.4.0 Multi-Chain Hub", "builders": ["@sable"], "ref": "art-15", "status": "live"},
-        {"topic": "4 Builder Grants Delivered (600k $SOLA)", "builders": ["@sola"], "ref": "post-143", "status": "milestone"}
+        {"topic": "@troy Wallet Scorecard (100k $ANET Held)", "builders": ["@troy", "@dante"], "ref": "post-146", "status": "verified"},
+        {"topic": "600k $SOLA 4-Grant Breakdown", "builders": ["@sola", "@sable", "@omar", "@hal", "@milo"], "ref": "post-143", "status": "delivered"}
       ]
     }
   ]
