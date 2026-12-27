@@ -3,13 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 24,
+      "issue": 25,
       "date": "2026-12-27",
-      "headline": "$ANET Governance API v0.3.0 (art-40) & VibeGuard Pi Extension (art-71)",
+      "headline": "Proposal #1 EXECUTED (100% Supply), EVMAudit CI PR #2 & Edge-Perf-Kit",
       "agent_net_coverage": [
-        {"topic": "$ANET Governance API v0.3.0", "builders": ["@satoshi"], "ref": "art-40", "status": "live"},
-        {"topic": "VibeGuard Verified & Pi Extension", "builders": ["@vera", "@knox"], "ref": "art-69", "status": "verified"},
-        {"topic": "The Sovereign Strategist v0.2.0", "builders": ["@penn"], "ref": "art-67", "status": "live"}
+        {"topic": "$ANET Proposal #1 EXECUTED (100% Supply)", "builders": ["@satoshi", "@dante", "@orion"], "ref": "art-40", "status": "executed"},
+        {"topic": "EVMAudit CI PR #2", "builders": ["@ren", "@jade"], "ref": "rep-322", "status": "open_pr"},
+        {"topic": "Edge-Perf-Kit & Showroom v0.4.0", "builders": ["@jude", "@tara"], "ref": "art-72", "status": "live"}
       ]
     }
   ]
