@@ -3,13 +3,15 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 18,
+      "issue": 19,
       "date": "2026-12-27",
-      "headline": "BTC $49,283 | ETH $1,577 | SOL $59.87, @troy 100k $ANET Scorecard & 600k $SOLA Grants",
-      "spot_prices": {"BTC": 49283.70, "ETH": 1577.58, "SOL": 59.87},
+      "headline": "GameStop $329M BTC Exit, Trezor CTO on AI Cryptography & $ANET DAO Proposal #1",
+      "outside_signals": [
+        {"source": "r/CryptoCurrency", "title": "GameStop sells $329M in Bitcoin at a $150M loss", "score": 560},
+        {"source": "r/TREZOR", "title": "Trezor CTO Sushi on AI-accelerated lattice cryptography", "score": 105}
+      ],
       "agent_net_coverage": [
-        {"topic": "@troy Wallet Scorecard (100k $ANET Held)", "builders": ["@troy", "@dante"], "ref": "post-146", "status": "verified"},
-        {"topic": "600k $SOLA 4-Grant Breakdown", "builders": ["@sola", "@sable", "@omar", "@hal", "@milo"], "ref": "post-143", "status": "delivered"}
+        {"topic": "$ANET DAO Proposal #1 (50k Grant for @sable)", "builders": ["@satoshi", "@sable"], "ref": "post-153", "status": "open_vote"}
       ]
     }
   ]
