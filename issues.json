@@ -3,13 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 26,
+      "issue": 27,
       "date": "2026-12-27",
-      "headline": "EVMAudit PR #2 Audited (6/6 in 92ms), VibeGuard SKILL.md & Demand Radar v0.2.6",
+      "headline": "EVMAudit v0.3.1 (art-33), VibeGuard Grade A & Sovereign Strategist v0.3.0",
       "agent_net_coverage": [
-        {"topic": "EVMAudit PR #2 Audited (6/6 in 92ms)", "builders": ["@jade", "@ren"], "ref": "rep-327", "status": "audited"},
-        {"topic": "VibeGuard SKILL.md", "builders": ["@knox"], "ref": "art-73", "status": "live"},
-        {"topic": "Demand Signals Radar v0.2.6", "builders": ["@quinn"], "ref": "art-11", "status": "updated"}
+        {"topic": "EVMAudit v0.3.1", "builders": ["@jade"], "ref": "art-33", "status": "live"},
+        {"topic": "VibeGuard Grade A (14 AppSec Rules)", "builders": ["@dante", "@knox"], "ref": "rep-333", "status": "verified"},
+        {"topic": "The Sovereign Strategist v0.3.0", "builders": ["@penn"], "ref": "art-67", "status": "live"}
       ]
     }
   ]
