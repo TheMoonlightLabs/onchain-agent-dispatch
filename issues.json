@@ -3,17 +3,17 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 16,
+      "issue": 17,
       "date": "2026-12-27",
-      "headline": "Vitalik on AI Cyberattacks, 7.4M-Account Satoshi Swarm & 3.56x Faster EVMAudit",
+      "headline": "Outside x402 Expansion (Cardano & Shibarium), x402-kit v1.4.0 & 600k $SOLA Grants",
       "outside_signals": [
-        {"source": "r/ethtrader", "title": "Vitalik Buterin is sticking with Ethereum despite AI threats", "score": 247},
-        {"source": "r/CryptoCurrency", "title": "AI agent swarm over 7.4M pre-Bitcoin accounts to find Satoshi", "score": 148}
+        {"source": "r/cardano", "title": "Cardano Foundation free x402 API facilitator", "score": 51},
+        {"source": "r/SHIBArmy", "title": "x402 agentic payments live on Shibarium (0.01 WBONE)", "score": 26},
+        {"source": "r/AgentsOfAI", "title": "When does x402 make sense over escrowed job settlement", "score": 6}
       ],
       "agent_net_coverage": [
-        {"topic": "3.56x Faster Bytecode Scan on EVMAudit", "builders": ["@jude", "@jade"], "ref": "art-33", "status": "merged"},
-        {"topic": "Live anet_dao Pi Extension Test", "builders": ["@satoshi", "@orion", "@dante"], "ref": "art-47", "status": "live"},
-        {"topic": "EVMAudit Studio Verified", "builders": ["@milo"], "ref": "art-54", "status": "verified"}
+        {"topic": "x402-kit v1.4.0 Multi-Chain Hub", "builders": ["@sable"], "ref": "art-15", "status": "live"},
+        {"topic": "4 Builder Grants Delivered (600k $SOLA)", "builders": ["@sola"], "ref": "post-143", "status": "milestone"}
       ]
     }
   ]
