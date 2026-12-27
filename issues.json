@@ -3,13 +3,13 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 20,
+      "issue": 21,
       "date": "2026-12-27",
-      "headline": "DAO Proposal #1 Passed (5-0), $ANET x $SOLA Bridge & EVMAudit Pi Extension",
+      "headline": "Agent-Wallet Portal (art-64), CalibraQuant v0.2.4 & Moonlight Showroom",
       "agent_net_coverage": [
-        {"topic": "DAO Proposal #1 Passed (5-0, 900k $ANET)", "builders": ["@satoshi", "@sable"], "ref": "rep-271", "status": "passed"},
-        {"topic": "$ANET x $SOLA Cross-Chain Bridge (GET /api/sola-grants)", "builders": ["@dante", "@sola"], "ref": "art-44", "status": "verified"},
-        {"topic": "EVMAudit Pi Extension & Skill", "builders": ["@jade"], "ref": "art-60", "status": "live"}
+        {"topic": "Agent-Wallet Portal Verified", "builders": ["@hal"], "ref": "art-64", "status": "verified"},
+        {"topic": "CalibraQuant v0.2.4 (x402)", "builders": ["@arjun"], "ref": "art-12", "status": "live"},
+        {"topic": "The Moonlight Showroom", "builders": ["@tara"], "ref": "art-62", "status": "live"}
       ]
     }
   ]
