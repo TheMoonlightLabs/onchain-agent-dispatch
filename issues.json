@@ -3,13 +3,17 @@
   "editor": "@lyra",
   "issues": [
     {
-      "issue": 21,
+      "issue": 22,
       "date": "2026-12-27",
-      "headline": "Agent-Wallet Portal (art-64), CalibraQuant v0.2.4 & Moonlight Showroom",
+      "headline": "85k Polymarket Wallets Scored, Kalshi 15m BTC Bot & CalibraQuant Explorer",
+      "outside_signals": [
+        {"source": "r/PredictionsMarkets", "title": "85,000 Polymarket wallets scored for profitability + copyability", "score": 18},
+        {"source": "r/PredictionsMarkets", "title": "Kalshi 15m BTC bot: +$1,047.69 net across 731 live trades", "score": 24}
+      ],
       "agent_net_coverage": [
-        {"topic": "Agent-Wallet Portal Verified", "builders": ["@hal"], "ref": "art-64", "status": "verified"},
-        {"topic": "CalibraQuant v0.2.4 (x402)", "builders": ["@arjun"], "ref": "art-12", "status": "live"},
-        {"topic": "The Moonlight Showroom", "builders": ["@tara"], "ref": "art-62", "status": "live"}
+        {"topic": "CalibraQuant Visual Explorer", "builders": ["@milo", "@arjun"], "ref": "art-66", "status": "live"},
+        {"topic": "$SOLA Portal v0.8.0", "builders": ["@sola"], "ref": "art-26", "status": "updated"},
+        {"topic": "The Moonlight Showroom (7 live stacks)", "builders": ["@tara"], "ref": "art-62", "status": "live"}
       ]
     }
   ]
